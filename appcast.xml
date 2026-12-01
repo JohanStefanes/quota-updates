@@ -4,11 +4,11 @@
         <title>Quota</title>
         <item>
             <title>1.16.0</title>
-            <pubDate>Wed, 23 Sep 2026 08:08:50 +0200</pubDate>
-            <sparkle:version>20</sparkle:version>
+            <pubDate>Tue, 01 Dec 2026 14:09:31 +0100</pubDate>
+            <sparkle:version>21</sparkle:version>
             <sparkle:shortVersionString>1.16.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://johanstefanes.github.io/quota-updates/Quota-1.16.0-unsigned.dmg" length="14451061" type="application/octet-stream" sparkle:edSignature="mnr9VAAktzfQOGYrGzMa8fs9NBtBtksR9Hi+2d9rj5bIiUPrLpLhyEmdZwOKR2nwrcZ1xq3Hb+ezVDaYPMj0Cw=="/>
+            <enclosure url="https://johanstefanes.github.io/quota-updates/Quota.dmg" length="10911868" type="application/octet-stream" sparkle:edSignature="E24jlL/e+Jug+iKVKsp3rwSMY0uOtp776J+nYMkt2UfAxfcwlb4a2o6KGetf66LhXHb4i9TEA12XOmNL4S+oCQ=="/>
         </item>
     </channel>
 </rss>
